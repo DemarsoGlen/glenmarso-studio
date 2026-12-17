@@ -3,37 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Мистериум — Glen Marso Studio</title>
+  <title>Универсум — Glen Marso Studio</title>
+  <meta name="description" content="Универсум: Алетейя, Мистериум, Футуристика">
   <meta name="theme-color" content="#000000">
-  <link rel="stylesheet" href="../../../styles-section.css">
-  <link rel="stylesheet" href="../../../styles-work.css">
+  <link rel="stylesheet" href="../../styles-section.css">
 </head>
 <body>
-  <div class="work-page">
-    <header class="work-header">
-      <a href="/kub/universum/" class="back-link" title="К Универсуму">←</a>
-      <div class="work-header-info">
-        <span class="work-type">Универсум</span>
-      </div>
+  <div class="section-page">
+
+    <header class="section-header">
+      <a href="/kub/" class="back-link" title="К КУБу">←</a>
+      <h1 class="section-title">Универсум</h1>
+      <div class="header-spacer"></div>
     </header>
 
-    <div class="work-title-block">
-      <h1 class="work-main-title">Мистериум</h1>
-      <p class="work-author">Glen Marso Studio</p>
+    <div class="section-intro">
+      <p>Три направления мысли и образа. Границы условны — пространство одно.</p>
     </div>
 
-    <article class="work-text">
-      <p>Раздел в процессе наполнения.</p>
-      <p>Здесь будут появляться максимы, миниатюры, эссе и другие формы.</p>
-    </article>
+    <div class="works-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
 
-    <nav class="work-nav">
-      <a href="/kub/universum/" class="work-nav-link">← Назад к Универсуму</a>
-    </nav>
+      <a href="/kub/universum/aletheia/" class="work-card">
+        <div class="work-cover">
+          <img src="cover-aletheia.jpg" alt="Алетейя">
+        </div>
+        <div class="work-info">
+          <h2 class="work-title">Алетейя</h2>
+          <span class="work-meta">Ясность · Максимы · Эссе</span>
+        </div>
+      </a>
+
+      <a href="/kub/universum/mysterium/" class="work-card">
+        <div class="work-cover">
+          <img src="cover-mysterium.jpg" alt="Мистериум">
+        </div>
+        <div class="work-info">
+          <h2 class="work-title">Мистериум</h2>
+          <span class="work-meta">Тайна · Мистика · Глубина</span>
+        </div>
+      </a>
+
+      <a href="/kub/universum/futuristica/" class="work-card">
+        <div class="work-cover">
+          <img src="cover-futuristica.jpg" alt="Футуристика">
+        </div>
+        <div class="work-info">
+          <h2 class="work-title">Футуристика</h2>
+          <span class="work-meta">Горизонт · Становление · Будущее</span>
+        </div>
+      </a>
+
+    </div>
 
     <footer class="section-footer">
       <p>© Glen Marso Studio</p>
     </footer>
   </div>
+
+  <script src="../../script-section.js"></script>
 </body>
 </html>
